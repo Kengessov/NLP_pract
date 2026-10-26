@@ -1,0 +1,26 @@
+# OS / editor / Jupyter
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.claude/
+.gradio/
+*.pem
+
+# Raw datasets (not committed, see project_docs/DATA_INVENTORY.md)
+/ENG/
+/KZ/
+/RU/
+
+# Large artifacts: trained models, cached embeddings, archives
+**/models/
+**/shared_embeddings/
+*.npz
+*.bin
+*.joblib
+*.zip
+Toxicity_Detection/splits/backup_*/
+
+# local helper script
+push_history.ps1

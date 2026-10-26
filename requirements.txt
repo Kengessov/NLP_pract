@@ -1,0 +1,47 @@
+# Core data science (used by 00_PROJECT_INVENTORY.ipynb)
+pandas==2.3.3
+numpy==2.0.2
+
+# Jupyter notebook server + kernel
+jupyter==1.1.1
+notebook==7.5.8
+ipykernel==6.31.0
+ipython==8.18.1
+ipywidgets==8.1.9
+
+# Jupyter core dependencies (pinned for reproducibility)
+nbformat==5.10.4
+nbconvert==7.17.2
+nbclient==0.10.2
+jupyter-core==5.8.1
+jupyter-client==8.6.3
+jupyter-server==2.18.2
+jupyterlab==4.5.11
+jupyterlab_server==2.28.0
+jupyterlab_pygments==0.3.0
+jupyterlab_widgets==3.0.17
+jupyter-lsp==2.3.1
+jupyter-events==0.12.1
+jupyter-console==6.6.3
+jupyter_server_terminals==0.5.4
+notebook_shim==0.2.4
+matplotlib-inline==0.2.2
+nest-asyncio==1.6.0
+traitlets==5.15.1
+pyzmq==27.3.0
+anyio==4.12.1
+python-dateutil==2.9.0.post0
+Pygments==2.21.0
+pexpect==4.9.0
+decorator==5.3.1
+stack-data==0.6.3
+parso==0.8.7
+jedi==0.19.2
+comm==0.2.3
+debugpy==1.8.21
+Send2Trash==2.2.0
+terminado==0.18.1
+Jinja2==3.1.6
+argon2-cffi==25.1.0
+argon2-cffi-bindings==25.1.0
+widgetsnbextension==4.0.16
