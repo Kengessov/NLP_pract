@@ -1,0 +1,24 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.claude/
+_old_scripts/
+
+# Large or regenerable artifacts (GitHub rejects files > 100 MB)
+**/models/
+**/shared_embeddings/
+*.npz
+*.bin
+*.safetensors
+*.joblib
+*.pt
+
+# Raw data is not redistributed (Telegram privacy, Jigsaw license)
+*.tsv
+train.csv
+test.csv
+test_labels.csv
+ru_toxicity_gold_annotation*.csv
+
+# Old split backups
+splits/backup_*/
