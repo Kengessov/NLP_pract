@@ -1,0 +1,14 @@
+{
+  "lang": "KK",
+  "stage": "stage2",
+  "fingerprint": "cd511959c84b15b4",
+  "seed": 42,
+  "sizes": {
+    "train": 2098,
+    "val": 447,
+    "test": 454
+  },
+  "derived_from": "stage1",
+  "previous_fingerprint": "a3fd9821e129bf58",
+  "file_sha256": "3a112ece506e76d3"
+}
