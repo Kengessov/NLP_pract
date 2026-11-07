@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+   NON_TOXIC       0.98      0.92      0.95     57735
+       TOXIC       0.53      0.87      0.66      6243
+
+    accuracy                           0.91     63978
+   macro avg       0.76      0.89      0.80     63978
+weighted avg       0.94      0.91      0.92     63978

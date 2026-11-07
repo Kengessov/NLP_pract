@@ -1,0 +1,98 @@
+{
+  "lang": "KK",
+  "model": "M2",
+  "stage": "stage2",
+  "split": "val",
+  "n": 447,
+  "labels": [
+    "INSULT",
+    "HATE",
+    "THREAT"
+  ],
+  "data": {
+    "file": "kz_toxicity_merged.tsv",
+    "file_sha256": "3a112ece506e76d3",
+    "label_fingerprint": "a3fd9821e129bf58",
+    "n_stage1": 12589,
+    "n_stage2": 2999,
+    "stage1_counts": {
+      "NON_TOXIC": 8012,
+      "TOXIC": 4577
+    },
+    "stage2_counts": {
+      "INSULT": 1591,
+      "HATE": 1144,
+      "THREAT": 264
+    },
+    "scripts": {
+      "cyrillic": 0.8931,
+      "latin": 0.0031,
+      "mixed": 0.1038,
+      "other": 0.0
+    }
+  },
+  "preproc_version": "kkru-v1",
+  "decision": {
+    "type": "class_bias",
+    "value": [
+      0.0,
+      -0.09999999999999964,
+      -0.09999999999999964
+    ],
+    "tuned_on": "val"
+  },
+  "fast_dev_run": false,
+  "accuracy": 0.8769574944071589,
+  "balanced_accuracy": 0.790377445361016,
+  "macro_f1": 0.8233757536308391,
+  "weighted_f1": 0.8739590291384298,
+  "macro_f1_ci95": [
+    0.7658730614762084,
+    0.8695070613695306
+  ],
+  "per_class": {
+    "INSULT": {
+      "precision": 0.902834008097166,
+      "recall": 0.9214876033057852,
+      "f1": 0.9120654396728016,
+      "support": 242,
+      "pr_auc": 0.9565798209973905,
+      "roc_auc": 0.951038097157831
+    },
+    "HATE": {
+      "precision": 0.8352272727272727,
+      "recall": 0.8855421686746988,
+      "f1": 0.8596491228070176,
+      "support": 166,
+      "pr_auc": 0.886127267771866,
+      "roc_auc": 0.9407451871543113
+    },
+    "THREAT": {
+      "precision": 0.9166666666666666,
+      "recall": 0.5641025641025641,
+      "f1": 0.6984126984126984,
+      "support": 39,
+      "pr_auc": 0.7229750165630265,
+      "roc_auc": 0.9145299145299146
+    }
+  },
+  "macro_pr_auc": 0.8552273684440944,
+  "macro_roc_auc": 0.9354377329473523,
+  "confusion_matrix": [
+    [
+      223,
+      18,
+      1
+    ],
+    [
+      18,
+      147,
+      1
+    ],
+    [
+      6,
+      11,
+      22
+    ]
+  ]
+}
