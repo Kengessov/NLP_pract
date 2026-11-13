@@ -1,0 +1,354 @@
+[
+  {
+    "lang": "KK",
+    "model": "M4",
+    "stage": "stage1",
+    "split": "val",
+    "n": 1888,
+    "labels": [
+      "NON_TOXIC",
+      "TOXIC"
+    ],
+    "data": {
+      "file": "kz_toxicity_merged.tsv",
+      "file_sha256": "3a112ece506e76d3",
+      "label_fingerprint": "cd511959c84b15b4",
+      "n_stage1": 12589,
+      "n_stage2": 2999,
+      "stage1_counts": {
+        "NON_TOXIC": 8012,
+        "TOXIC": 4577
+      },
+      "stage2_counts": {
+        "INSULT": 1591,
+        "HATE": 1144,
+        "THREAT": 264
+      },
+      "scripts": {
+        "cyrillic": 0.8931,
+        "latin": 0.0031,
+        "mixed": 0.1038,
+        "other": 0.0
+      }
+    },
+    "preproc_version": "kkru-v1",
+    "decision": {
+      "type": "threshold",
+      "value": 0.41140210175896674,
+      "tuned_on": "val"
+    },
+    "fast_dev_run": false,
+    "accuracy": 0.7907838983050848,
+    "balanced_accuracy": 0.7709223694231675,
+    "macro_f1": 0.7725175615917792,
+    "weighted_f1": 0.7901351872816216,
+    "macro_f1_ci95": [
+      0.7517884799511163,
+      0.7919622730775981
+    ],
+    "per_class": {
+      "NON_TOXIC": {
+        "precision": 0.8304668304668305,
+        "recall": 0.8435940099833611,
+        "f1": 0.8369789517127528,
+        "support": 1202,
+        "pr_auc": 0.8906845856315356,
+        "roc_auc": 0.8470830928045094
+      },
+      "TOXIC": {
+        "precision": 0.7181409295352323,
+        "recall": 0.6982507288629738,
+        "f1": 0.7080561714708056,
+        "support": 686,
+        "pr_auc": 0.786669723762818,
+        "roc_auc": 0.8470830928045094
+      }
+    },
+    "macro_pr_auc": 0.8386771546971767,
+    "macro_roc_auc": 0.8470830928045094,
+    "confusion_matrix": [
+      [
+        1014,
+        188
+      ],
+      [
+        207,
+        479
+      ]
+    ]
+  },
+  {
+    "lang": "KK",
+    "model": "M4",
+    "stage": "stage1",
+    "split": "test",
+    "n": 1889,
+    "labels": [
+      "NON_TOXIC",
+      "TOXIC"
+    ],
+    "data": {
+      "file": "kz_toxicity_merged.tsv",
+      "file_sha256": "3a112ece506e76d3",
+      "label_fingerprint": "cd511959c84b15b4",
+      "n_stage1": 12589,
+      "n_stage2": 2999,
+      "stage1_counts": {
+        "NON_TOXIC": 8012,
+        "TOXIC": 4577
+      },
+      "stage2_counts": {
+        "INSULT": 1591,
+        "HATE": 1144,
+        "THREAT": 264
+      },
+      "scripts": {
+        "cyrillic": 0.8931,
+        "latin": 0.0031,
+        "mixed": 0.1038,
+        "other": 0.0
+      }
+    },
+    "preproc_version": "kkru-v1",
+    "decision": {
+      "type": "threshold",
+      "value": 0.41140210175896674,
+      "tuned_on": "val"
+    },
+    "fast_dev_run": false,
+    "accuracy": 0.7797776601376389,
+    "balanced_accuracy": 0.7586645983041365,
+    "macro_f1": 0.760416006087894,
+    "weighted_f1": 0.7789844452603681,
+    "macro_f1_ci95": [
+      0.7386101774679207,
+      0.7799819529170819
+    ],
+    "per_class": {
+      "NON_TOXIC": {
+        "precision": 0.821078431372549,
+        "recall": 0.8361064891846922,
+        "f1": 0.8285243198680956,
+        "support": 1202,
+        "pr_auc": 0.8954800065286528,
+        "roc_auc": 0.8450956314923938
+      },
+      "TOXIC": {
+        "precision": 0.7037593984962406,
+        "recall": 0.6812227074235808,
+        "f1": 0.6923076923076923,
+        "support": 687,
+        "pr_auc": 0.7733228184264891,
+        "roc_auc": 0.8450956314923938
+      }
+    },
+    "macro_pr_auc": 0.8344014124775709,
+    "macro_roc_auc": 0.8450956314923938,
+    "confusion_matrix": [
+      [
+        1005,
+        197
+      ],
+      [
+        219,
+        468
+      ]
+    ]
+  },
+  {
+    "lang": "KK",
+    "model": "M4",
+    "stage": "stage2",
+    "split": "val",
+    "n": 447,
+    "labels": [
+      "INSULT",
+      "HATE",
+      "THREAT"
+    ],
+    "data": {
+      "file": "kz_toxicity_merged.tsv",
+      "file_sha256": "3a112ece506e76d3",
+      "label_fingerprint": "cd511959c84b15b4",
+      "n_stage1": 12589,
+      "n_stage2": 2999,
+      "stage1_counts": {
+        "NON_TOXIC": 8012,
+        "TOXIC": 4577
+      },
+      "stage2_counts": {
+        "INSULT": 1591,
+        "HATE": 1144,
+        "THREAT": 264
+      },
+      "scripts": {
+        "cyrillic": 0.8931,
+        "latin": 0.0031,
+        "mixed": 0.1038,
+        "other": 0.0
+      }
+    },
+    "preproc_version": "kkru-v1",
+    "decision": {
+      "type": "class_bias",
+      "value": [
+        0.0,
+        0.7000000000000002,
+        -0.09999999999999964
+      ],
+      "tuned_on": "val"
+    },
+    "fast_dev_run": false,
+    "accuracy": 0.8523489932885906,
+    "balanced_accuracy": 0.8076880524854237,
+    "macro_f1": 0.8052940712947865,
+    "weighted_f1": 0.8530821169716573,
+    "macro_f1_ci95": [
+      0.7497596140814687,
+      0.8530151793014172
+    ],
+    "per_class": {
+      "INSULT": {
+        "precision": 0.9395348837209302,
+        "recall": 0.8347107438016529,
+        "f1": 0.8840262582056893,
+        "support": 242,
+        "pr_auc": 0.942555978370224,
+        "roc_auc": 0.9289256198347108
+      },
+      "HATE": {
+        "precision": 0.7846153846153846,
+        "recall": 0.9216867469879518,
+        "f1": 0.8476454293628809,
+        "support": 166,
+        "pr_auc": 0.8354921022815571,
+        "roc_auc": 0.907430433477683
+      },
+      "THREAT": {
+        "precision": 0.7027027027027027,
+        "recall": 0.6666666666666666,
+        "f1": 0.6842105263157895,
+        "support": 39,
+        "pr_auc": 0.7157683320175474,
+        "roc_auc": 0.9297385620915033
+      }
+    },
+    "macro_pr_auc": 0.8312721375564429,
+    "macro_roc_auc": 0.9220315384679658,
+    "confusion_matrix": [
+      [
+        202,
+        34,
+        6
+      ],
+      [
+        8,
+        153,
+        5
+      ],
+      [
+        5,
+        8,
+        26
+      ]
+    ]
+  },
+  {
+    "lang": "KK",
+    "model": "M4",
+    "stage": "stage2",
+    "split": "test",
+    "n": 454,
+    "labels": [
+      "INSULT",
+      "HATE",
+      "THREAT"
+    ],
+    "data": {
+      "file": "kz_toxicity_merged.tsv",
+      "file_sha256": "3a112ece506e76d3",
+      "label_fingerprint": "cd511959c84b15b4",
+      "n_stage1": 12589,
+      "n_stage2": 2999,
+      "stage1_counts": {
+        "NON_TOXIC": 8012,
+        "TOXIC": 4577
+      },
+      "stage2_counts": {
+        "INSULT": 1591,
+        "HATE": 1144,
+        "THREAT": 264
+      },
+      "scripts": {
+        "cyrillic": 0.8931,
+        "latin": 0.0031,
+        "mixed": 0.1038,
+        "other": 0.0
+      }
+    },
+    "preproc_version": "kkru-v1",
+    "decision": {
+      "type": "class_bias",
+      "value": [
+        0.0,
+        0.7000000000000002,
+        -0.09999999999999964
+      ],
+      "tuned_on": "val"
+    },
+    "fast_dev_run": false,
+    "accuracy": 0.7907488986784141,
+    "balanced_accuracy": 0.7262216762216762,
+    "macro_f1": 0.7120331862321564,
+    "weighted_f1": 0.7930379233471403,
+    "macro_f1_ci95": [
+      0.6532904878111779,
+      0.7615974732446159
+    ],
+    "per_class": {
+      "INSULT": {
+        "precision": 0.9356435643564357,
+        "recall": 0.75,
+        "f1": 0.8325991189427313,
+        "support": 252,
+        "pr_auc": 0.9203471377658476,
+        "roc_auc": 0.9047029702970298
+      },
+      "HATE": {
+        "precision": 0.705607476635514,
+        "recall": 0.9151515151515152,
+        "f1": 0.7968337730870713,
+        "support": 165,
+        "pr_auc": 0.8235038950065998,
+        "roc_auc": 0.8854776135052952
+      },
+      "THREAT": {
+        "precision": 0.5,
+        "recall": 0.5135135135135135,
+        "f1": 0.5066666666666667,
+        "support": 37,
+        "pr_auc": 0.5666969933709002,
+        "roc_auc": 0.8766608334953659
+      }
+    },
+    "macro_pr_auc": 0.770182675381116,
+    "macro_roc_auc": 0.8889471390992303,
+    "confusion_matrix": [
+      [
+        189,
+        49,
+        14
+      ],
+      [
+        9,
+        151,
+        5
+      ],
+      [
+        4,
+        14,
+        19
+      ]
+    ]
+  }
+]
