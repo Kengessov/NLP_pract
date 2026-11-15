@@ -1,0 +1,66 @@
+{
+  "lang": "EN",
+  "model": "M5",
+  "stage": "stage1",
+  "split": "val",
+  "n": 23936,
+  "labels": [
+    "NON_TOXIC",
+    "TOXIC"
+  ],
+  "data": {
+    "file": "train.csv",
+    "file_sha256": "bd4084611bd27c93",
+    "label_fingerprint": "f79d573c62f3d195",
+    "n_stage1": 159571,
+    "stage1_counts": {
+      "TOXIC": 16225,
+      "NON_TOXIC": 143346
+    }
+  },
+  "preproc_version": "kkru-v1",
+  "decision": {
+    "type": "threshold",
+    "value": 0.8610715270042419,
+    "tuned_on": "val"
+  },
+  "fast_dev_run": false,
+  "accuracy": 0.9688753342245989,
+  "balanced_accuracy": 0.9074400180006569,
+  "macro_f1": 0.9135393842443822,
+  "weighted_f1": 0.9686412639364169,
+  "macro_f1_ci95": [
+    0.9076654879691495,
+    0.9196279655292097
+  ],
+  "per_class": {
+    "NON_TOXIC": {
+      "precision": 0.9808645693369782,
+      "recall": 0.984559575853409,
+      "f1": 0.982708599280492,
+      "support": 21502,
+      "pr_auc": 0.9985346136739425,
+      "roc_auc": 0.9878095744967867
+    },
+    "TOXIC": {
+      "precision": 0.8589035274118147,
+      "recall": 0.8303204601479047,
+      "f1": 0.8443701692082725,
+      "support": 2434,
+      "pr_auc": 0.9274396947595502,
+      "roc_auc": 0.9878095744967869
+    }
+  },
+  "macro_pr_auc": 0.9629871542167463,
+  "macro_roc_auc": 0.9878095744967867,
+  "confusion_matrix": [
+    [
+      21170,
+      332
+    ],
+    [
+      413,
+      2021
+    ]
+  ]
+}
