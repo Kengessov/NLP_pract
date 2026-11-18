@@ -1,0 +1,61 @@
+{
+  "lang": "RU",
+  "model": "M5",
+  "stage": "stage2",
+  "split": "val",
+  "n": 346,
+  "labels": [
+    "INSULT",
+    "HATE",
+    "THREAT"
+  ],
+  "accuracy": 0.8930635838150289,
+  "balanced_accuracy": 0.8906547997457088,
+  "macro_f1": 0.5846743074169076,
+  "weighted_f1": 0.8947330045747544,
+  "per_class": {
+    "INSULT": {
+      "precision": 0.9475982532751092,
+      "recall": 0.8966942148760331,
+      "f1": 0.921443736730361,
+      "support": 242,
+      "pr_auc": 0.9700752390373432,
+      "roc_auc": 0.9398839796567069
+    },
+    "HATE": {
+      "precision": 0.7863247863247863,
+      "recall": 0.8846153846153846,
+      "f1": 0.832579185520362,
+      "support": 104,
+      "pr_auc": 0.8957576874877692,
+      "roc_auc": 0.941036236490782
+    },
+    "THREAT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0,
+      "pr_auc": null,
+      "roc_auc": null
+    }
+  },
+  "macro_pr_auc": 0.9329164632625562,
+  "macro_roc_auc": 0.9404601080737445,
+  "confusion_matrix": [
+    [
+      217,
+      25,
+      0
+    ],
+    [
+      12,
+      92,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ]
+}

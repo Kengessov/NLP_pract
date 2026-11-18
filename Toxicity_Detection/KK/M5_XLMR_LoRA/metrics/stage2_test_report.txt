@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+      INSULT       0.95      0.86      0.90       252
+        HATE       0.83      0.90      0.86       165
+      THREAT       0.54      0.70      0.61        37
+
+    accuracy                           0.86       454
+   macro avg       0.77      0.82      0.79       454
+weighted avg       0.87      0.86      0.86       454

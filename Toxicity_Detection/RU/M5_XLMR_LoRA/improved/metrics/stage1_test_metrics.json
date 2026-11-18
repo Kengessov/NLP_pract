@@ -1,0 +1,78 @@
+{
+  "lang": "RU",
+  "model": "M5",
+  "stage": "stage1",
+  "split": "test",
+  "n": 2162,
+  "labels": [
+    "NON_TOXIC",
+    "TOXIC"
+  ],
+  "data": {
+    "file": "ru_toxicity_gold_annotation (1).csv",
+    "file_sha256": "aa6ddadc5bd33a90",
+    "label_fingerprint": "5cdab3980b197bc9",
+    "n_stage1": 14412,
+    "n_stage2": 2309,
+    "stage1_counts": {
+      "NON_TOXIC": 11430,
+      "TOXIC": 2982
+    },
+    "stage2_counts": {
+      "INSULT": 1593,
+      "HATE": 712,
+      "THREAT": 4
+    },
+    "scripts": {
+      "cyrillic": 0.9323,
+      "latin": 0.0006,
+      "mixed": 0.0672,
+      "other": 0.0
+    }
+  },
+  "preproc_version": "kkru-v1",
+  "decision": {
+    "type": "threshold",
+    "value": 0.7191560637772082,
+    "tuned_on": "val"
+  },
+  "fast_dev_run": false,
+  "accuracy": 0.8950046253469011,
+  "balanced_accuracy": 0.8626952602709348,
+  "macro_f1": 0.8467707918666822,
+  "weighted_f1": 0.89719164994823,
+  "macro_f1_ci95": [
+    0.8283886481355737,
+    0.8645935103970639
+  ],
+  "per_class": {
+    "NON_TOXIC": {
+      "precision": 0.9481927710843373,
+      "recall": 0.9177842565597668,
+      "f1": 0.9327407407407408,
+      "support": 1715,
+      "pr_auc": 0.9844043591540634,
+      "roc_auc": 0.9423092727023696
+    },
+    "TOXIC": {
+      "precision": 0.7191235059760956,
+      "recall": 0.8076062639821029,
+      "f1": 0.7608008429926238,
+      "support": 447,
+      "pr_auc": 0.7815889123074511,
+      "roc_auc": 0.9423092727023694
+    }
+  },
+  "macro_pr_auc": 0.8829966357307573,
+  "macro_roc_auc": 0.9423092727023695,
+  "confusion_matrix": [
+    [
+      1574,
+      141
+    ],
+    [
+      86,
+      361
+    ]
+  ]
+}
