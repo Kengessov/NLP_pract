@@ -1,0 +1,15 @@
+stage,model,val_macro_f1,test_macro_f1
+stage1,M1,0.7984,0.7928
+stage1,M2,0.7975,0.7916
+stage1,M3,0.7645,0.776
+stage1,M4,0.7725,0.7604
+stage1,M5,0.8187,0.8085
+stage1,M7,0.8204,0.7954
+stage1,ENSEMBLE,,0.8343
+stage2,M1,0.8211,0.7324
+stage2,M2,0.821,0.761
+stage2,M3,0.7309,0.6541
+stage2,M4,0.8084,0.7168
+stage2,M5,0.8654,0.785
+stage2,M7,0.8502,0.7933
+stage2,ENSEMBLE,,0.7934
