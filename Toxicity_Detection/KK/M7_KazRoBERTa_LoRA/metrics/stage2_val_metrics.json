@@ -1,0 +1,98 @@
+{
+  "lang": "KK",
+  "model": "M7",
+  "stage": "stage2",
+  "split": "val",
+  "n": 447,
+  "labels": [
+    "INSULT",
+    "HATE",
+    "THREAT"
+  ],
+  "data": {
+    "file": "kz_toxicity_merged.tsv",
+    "file_sha256": "3a112ece506e76d3",
+    "label_fingerprint": "cd511959c84b15b4",
+    "n_stage1": 12589,
+    "n_stage2": 2999,
+    "stage1_counts": {
+      "NON_TOXIC": 8012,
+      "TOXIC": 4577
+    },
+    "stage2_counts": {
+      "INSULT": 1591,
+      "HATE": 1144,
+      "THREAT": 264
+    },
+    "scripts": {
+      "cyrillic": 0.8931,
+      "latin": 0.0031,
+      "mixed": 0.1038,
+      "other": 0.0
+    }
+  },
+  "preproc_version": "kkru-v1",
+  "decision": {
+    "type": "class_bias",
+    "value": [
+      0.0,
+      -1.5,
+      -2.4
+    ],
+    "tuned_on": "val"
+  },
+  "fast_dev_run": false,
+  "accuracy": 0.8993288590604027,
+  "balanced_accuracy": 0.8399995404376565,
+  "macro_f1": 0.8577727462210288,
+  "weighted_f1": 0.8980994272180527,
+  "macro_f1_ci95": [
+    0.8095732004066032,
+    0.8969569875272594
+  ],
+  "per_class": {
+    "INSULT": {
+      "precision": 0.9230769230769231,
+      "recall": 0.9421487603305785,
+      "f1": 0.9325153374233128,
+      "support": 242,
+      "pr_auc": 0.94875824271805,
+      "roc_auc": 0.9519955654101996
+    },
+    "HATE": {
+      "precision": 0.875,
+      "recall": 0.8855421686746988,
+      "f1": 0.8802395209580839,
+      "support": 166,
+      "pr_auc": 0.8885771767132369,
+      "roc_auc": 0.9276894053080649
+    },
+    "THREAT": {
+      "precision": 0.84375,
+      "recall": 0.6923076923076923,
+      "f1": 0.7605633802816901,
+      "support": 39,
+      "pr_auc": 0.7551405770139565,
+      "roc_auc": 0.9175779286073404
+    }
+  },
+  "macro_pr_auc": 0.8641586654817478,
+  "macro_roc_auc": 0.9324209664418683,
+  "confusion_matrix": [
+    [
+      228,
+      13,
+      1
+    ],
+    [
+      15,
+      147,
+      4
+    ],
+    [
+      4,
+      8,
+      27
+    ]
+  ]
+}
