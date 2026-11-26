@@ -1,0 +1,123 @@
+{
+  "lang": "JOINT_KKRU",
+  "model": "M8",
+  "stage": "stage2_RU",
+  "split": "test",
+  "n": 347,
+  "labels": [
+    "INSULT",
+    "HATE",
+    "THREAT"
+  ],
+  "data": {
+    "KK": {
+      "file": "kz_toxicity_merged.tsv",
+      "file_sha256": "3a112ece506e76d3",
+      "label_fingerprint": "cd511959c84b15b4",
+      "n_stage1": 12589,
+      "n_stage2": 2999,
+      "stage1_counts": {
+        "NON_TOXIC": 8012,
+        "TOXIC": 4577
+      },
+      "stage2_counts": {
+        "INSULT": 1591,
+        "HATE": 1144,
+        "THREAT": 264
+      },
+      "scripts": {
+        "cyrillic": 0.8931,
+        "latin": 0.0031,
+        "mixed": 0.1038,
+        "other": 0.0
+      }
+    },
+    "RU": {
+      "file": "ru_toxicity_gold_annotation (1).csv",
+      "file_sha256": "aa6ddadc5bd33a90",
+      "label_fingerprint": "5cdab3980b197bc9",
+      "n_stage1": 14412,
+      "n_stage2": 2309,
+      "stage1_counts": {
+        "NON_TOXIC": 11430,
+        "TOXIC": 2982
+      },
+      "stage2_counts": {
+        "INSULT": 1593,
+        "HATE": 712,
+        "THREAT": 4
+      },
+      "scripts": {
+        "cyrillic": 0.9323,
+        "latin": 0.0006,
+        "mixed": 0.0672,
+        "other": 0.0
+      }
+    },
+    "file_sha256": "3a112ece506e76d3"
+  },
+  "preproc_version": "kkru-v1",
+  "decision": {
+    "type": "class_bias",
+    "value": [
+      0.0,
+      1.2000000000000002,
+      -3.0
+    ],
+    "tuned_on": "val"
+  },
+  "fast_dev_run": false,
+  "accuracy": 0.8962536023054755,
+  "balanced_accuracy": 0.5897277863379559,
+  "macro_f1": 0.5897277863379559,
+  "weighted_f1": 0.8962536023054755,
+  "macro_f1_ci95": [
+    0.5632122719898985,
+    0.6132382100260866
+  ],
+  "per_class": {
+    "INSULT": {
+      "precision": 0.923728813559322,
+      "recall": 0.923728813559322,
+      "f1": 0.923728813559322,
+      "support": 236,
+      "pr_auc": 0.9703084730044341,
+      "roc_auc": 0.940277141548328
+    },
+    "HATE": {
+      "precision": 0.8454545454545455,
+      "recall": 0.8454545454545455,
+      "f1": 0.8454545454545455,
+      "support": 110,
+      "pr_auc": 0.8874426620996346,
+      "roc_auc": 0.9455696202531646
+    },
+    "THREAT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1,
+      "pr_auc": 0.3333333333333333,
+      "roc_auc": 0.9942196531791907
+    }
+  },
+  "macro_pr_auc": 0.730361489479134,
+  "macro_roc_auc": 0.9600221383268943,
+  "confusion_matrix": [
+    [
+      218,
+      17,
+      1
+    ],
+    [
+      17,
+      93,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ]
+  ]
+}

@@ -1,0 +1,17 @@
+stage,lang,model,test_macro_f1,diff_vs_M8,ci95,verdict
+stage1,KK,M8 (KK+RU),0.8213,,,
+stage1,KK,M5_XLMR_LoRA,0.8085,+0.0131,"[-0.0024, +0.0287]",no significant difference
+stage1,KK,M7_KazRoBERTa_LoRA,0.7954,+0.0258,"[+0.0069, +0.0445]",M8 better
+stage1,KK,M6_Ensemble,0.8343,-0.0130,"[-0.0293, +0.0034]",no significant difference
+stage1,KK,M1_LogisticRegression,0.7928,+0.0283,"[+0.0088, +0.0488]",M8 better
+stage1,RU,M8 (KK+RU),0.8835,,,
+stage1,RU,M5_XLMR_LoRA,0.868,+0.0158,"[+0.0004, +0.0313]",M8 better
+stage1,RU,M1_LogisticRegression,0.8416,+0.0420,"[+0.0222, +0.0618]",M8 better
+stage2,KK,M8 (KK+RU),0.7851,,,
+stage2,KK,M5_XLMR_LoRA,0.7916,-0.0061,"[-0.0550, +0.0415]",no significant difference
+stage2,KK,M7_KazRoBERTa_LoRA,0.7933,-0.0079,"[-0.0650, +0.0468]",no significant difference
+stage2,KK,M6_Ensemble,0.7934,-0.0083,"[-0.0624, +0.0423]",no significant difference
+stage2,KK,M1_LogisticRegression,0.7342,+0.0514,"[-0.0161, +0.1153]",no significant difference
+stage2,RU,M8 (KK+RU),0.5897,,,
+stage2,RU,M5_XLMR_LoRA,0.5946,-0.0048,"[-0.0276, +0.0170]",no significant difference
+stage2,RU,M1_LogisticRegression,0.5487,+0.0415,"[+0.0081, +0.0745]",M8 better
