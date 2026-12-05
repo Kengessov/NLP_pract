@@ -1,0 +1,15 @@
+{
+  "created": "2026-11-16T05:59:22",
+  "python": "3.9.6",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "pandas": "2.3.3",
+  "root": "/Users/nurkhan/Desktop/Archive",
+  "source_hashes": {
+    "KK_merged": "acc8b9c0b7f0fb14c1ca16248886b6a9b01ec25bf7b671d035bc576d8ea81b64",
+    "RU_gold": "aa6ddadc5bd33a9064b36180ab7b3e7605ea74a0b939b3b2e4212b2526bd80ea",
+    "EN_train": "bd4084611bd27c939ba98e5e63bc3e5a2c1a4e99477dcba46c829e4c986c429d",
+    "EN_test": null,
+    "EN_test_labels": null,
+    "EN_sample_submission": null
+  }
+}
